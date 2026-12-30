@@ -11,5 +11,13 @@ export default defineMain({
     "@storybook/addon-a11y",
     "@storybook/addon-docs"
   ],
-  "framework": "@storybook/react-vite"
+  "framework": "@storybook/react-vite",
+  // The library build's declaration bundler looks for dist/index.d.ts, which a
+  // Storybook build never emits, so leaving it in fails `storybook build`.
+  viteFinal: (config) => ({
+    ...config,
+    plugins: config.plugins
+      ?.flat()
+      .filter((plugin) => !(plugin && 'name' in plugin && plugin.name === 'vite:dts')),
+  }),
 });

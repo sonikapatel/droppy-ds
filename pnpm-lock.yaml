@@ -56,6 +56,9 @@ importers:
       '@terrazzo/cli':
         specifier: ^2.7.1
         version: 2.7.1(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.12)
+      '@terrazzo/parser':
+        specifier: 2.7.1
+        version: 2.7.1(yaml-to-momoa@0.1.0)
       '@terrazzo/plugin-css':
         specifier: ^2.7.1
         version: 2.7.1(patch_hash=6f7661621f1b1742509e20135b7f9c0ef6d349243f94d4c1365a6cf755a4804e)(@terrazzo/cli@2.7.1(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.12))(@terrazzo/parser@2.7.1(yaml-to-momoa@0.1.0))
