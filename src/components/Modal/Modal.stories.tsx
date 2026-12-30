@@ -13,7 +13,7 @@ const meta = preview.meta({
   args: {
     isOpen: false,
     onClose: fn(),
-    'aria-label': 'Remove item',
+    'aria-label': 'Remove this item?',
     // Modal leaves content padding to the caller.
     children: (
       <div style={{ padding: 'var(--ds-space-md)' }}>
@@ -51,7 +51,7 @@ export const OpenAndClose = meta.story({
     const page = within(canvasElement.ownerDocument.body)
 
     await userEvent.click(canvas.getByRole('button', { name: 'Remove item' }))
-    const dialog = await page.findByRole('dialog', { name: 'Remove item' })
+    const dialog = await page.findByRole('dialog', { name: 'Remove this item?' })
     // It fades in, so it starts out transparent.
     await waitFor(() => expect(dialog).toBeVisible())
 

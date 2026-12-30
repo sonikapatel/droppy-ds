@@ -20,7 +20,7 @@ const meta = preview.meta({
 
 export const Padded = meta.story()
 
-export const Bare = meta.story({ args: { padded: false } })
+export const WithoutPadding = meta.story({ args: { padded: false } })
 
 export const Interactive = meta.story({ args: { interactive: true } })
 

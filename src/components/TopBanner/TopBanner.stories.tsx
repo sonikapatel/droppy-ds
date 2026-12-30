@@ -19,7 +19,7 @@ export const Default = meta.story()
 
 export const WithPhoto = meta.story({ args: { photoUrl } })
 
-export const DeeperHeadingLevel = meta.story({
+export const HeadingLevelTwo = meta.story({
   args: { level: 2 },
   play: async ({ canvas }) => {
     await expect(canvas.getByRole('heading', { level: 2 })).toHaveTextContent('Burger Kingdom')

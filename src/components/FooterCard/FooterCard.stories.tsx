@@ -18,7 +18,7 @@ const meta = preview.meta({
   args: { title: 'Discover us' },
 })
 
-export const Default = meta.story({
+export const LinksColumn = meta.story({
   args: {
     links: [
       { name: 'About us', href: '#about' },

@@ -47,6 +47,9 @@ importers:
       '@storybook/addon-docs':
         specifier: 11.0.0-rc.2
         version: 11.0.0-rc.2(@types/react@19.2.18)(storybook@11.0.0-rc.2(@types/react@19.2.18)(prettier@3.9.6)(react@19.2.8))
+      '@storybook/addon-themes':
+        specifier: 11.0.0-rc.2
+        version: 11.0.0-rc.2(storybook@11.0.0-rc.2(@types/react@19.2.18)(prettier@3.9.6)(react@19.2.8))
       '@storybook/addon-vitest':
         specifier: 11.0.0-rc.2
         version: 11.0.0-rc.2(@vitest/browser-playwright@4.1.10)(@vitest/browser@4.1.10)(react@19.2.8)(storybook@11.0.0-rc.2(@types/react@19.2.18)(prettier@3.9.6)(react@19.2.8))(vitest@4.1.10)
@@ -1176,6 +1179,11 @@ packages:
     peerDependenciesMeta:
       '@types/react':
         optional: true
+
+  '@storybook/addon-themes@11.0.0-rc.2':
+    resolution: {integrity: sha512-ATJn/uOq8ptbbxQPDEIpIVL3ja2ziemlaol8Iar40/OerXDvid5JXcCZizy5R/d0NpceQUkJl0zZX3nNKzgBNw==}
+    peerDependencies:
+      storybook: ^11.0.0-rc.2
 
   '@storybook/addon-vitest@11.0.0-rc.2':
     resolution: {integrity: sha512-FhkV4XcARxVwzrX2QB6lUi32MGZRWOFW4yMnr4xPfC1EX6pgxlQsYHtZayI1u8A78bEafVZXL02V1AqWe5LmpQ==}
@@ -3179,6 +3187,10 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
+  ts-dedent@2.3.0:
+    resolution: {integrity: sha512-JfJeIHke7y2egdGGgRAvpCwYFUsHlM2gPcrVOxFkznt/4uzQ7HFmvE63iFHVLBJNDuyDOQgijDK/tXH/f6Msjg==}
+    engines: {node: '>=6.10'}
+
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
@@ -4270,6 +4282,11 @@ snapshots:
       unplugin: 2.3.11
     optionalDependencies:
       '@types/react': 19.2.18
+
+  '@storybook/addon-themes@11.0.0-rc.2(storybook@11.0.0-rc.2(@types/react@19.2.18)(prettier@3.9.6)(react@19.2.8))':
+    dependencies:
+      storybook: 11.0.0-rc.2(@types/react@19.2.18)(prettier@3.9.6)(react@19.2.8)
+      ts-dedent: 2.3.0
 
   '@storybook/addon-vitest@11.0.0-rc.2(@vitest/browser-playwright@4.1.10)(@vitest/browser@4.1.10)(react@19.2.8)(storybook@11.0.0-rc.2(@types/react@19.2.18)(prettier@3.9.6)(react@19.2.8))(vitest@4.1.10)':
     dependencies:
@@ -6663,6 +6680,8 @@ snapshots:
   ts-api-utils@2.5.0(typescript@5.9.3):
     dependencies:
       typescript: 5.9.3
+
+  ts-dedent@2.3.0: {}
 
   tslib@2.9.1:
     optional: true

@@ -16,10 +16,10 @@ const meta = preview.meta({
   },
 })
 
-export const Default = meta.story()
+export const BoundedPageContent = meta.story()
 
 /** Edge to edge until the desktop breakpoint, then the same as the default. */
-export const DesktopOnly = meta.story({
+export const FullWidthBelowDesktop = meta.story({
   args: { desktopOnly: true },
   globals: { viewport: { value: 'mobile1', isRotated: false } },
 })

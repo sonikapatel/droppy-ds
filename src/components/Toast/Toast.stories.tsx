@@ -22,7 +22,7 @@ const meta = preview.meta({
   args: { timeout: 0, children: <AddToCart /> },
 })
 
-export const Raised = meta.story({
+export const AddedToCart = meta.story({
   play: async ({ canvas, canvasElement, userEvent }) => {
     await userEvent.click(canvas.getByRole('button', { name: 'Add to cart' }))
     // Toasts portal to the body, outside the story's canvas.
@@ -32,7 +32,7 @@ export const Raised = meta.story({
   },
 })
 
-export const Dismissed = meta.story({
+export const DismissedWithButton = meta.story({
   play: async ({ canvas, canvasElement, userEvent }) => {
     const page = within(canvasElement.ownerDocument.body)
     await userEvent.click(canvas.getByRole('button', { name: 'Add to cart' }))

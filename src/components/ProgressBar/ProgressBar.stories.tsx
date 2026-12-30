@@ -9,14 +9,14 @@ const meta = preview.meta({
   args: { label: 'Checkout progress', value: 2, max: 4 },
 })
 
-export const Default = meta.story()
+export const CheckoutStepProgress = meta.story()
 
 export const Empty = meta.story({ args: { value: 0 } })
 
 export const Complete = meta.story({ args: { value: 4 } })
 
 /** A value past the end is held at `max`. */
-export const ClampedToMaximum = meta.story({
+export const ValueAboveMaximumIsClamped = meta.story({
   args: { value: 9 },
   play: async ({ canvas }) => {
     await expect(canvas.getByRole('progressbar', { name: 'Checkout progress' })).toHaveAttribute(

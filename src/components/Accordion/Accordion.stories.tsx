@@ -17,7 +17,7 @@ const meta = preview.meta({
 })
 
 /** Opening one section closes the other. */
-export const Default = meta.story({
+export const OneOpenAtATime = meta.story({
   args: { defaultValue: ['delivery'] },
   play: async ({ canvas, userEvent }) => {
     const delivery = canvas.getByRole('button', { name: 'How long does delivery take?' })

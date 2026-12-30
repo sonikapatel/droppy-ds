@@ -21,7 +21,7 @@ const meta = preview.meta({
   },
 })
 
-export const HeaderAndFooter = meta.story({
+export const FullPageTemplate = meta.story({
   args: {
     header: <TopBanner title="Restaurants" />,
     footer: (

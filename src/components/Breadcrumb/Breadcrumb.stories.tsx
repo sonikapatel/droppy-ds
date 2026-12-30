@@ -8,7 +8,7 @@ const meta = preview.meta({
   tags: ['ai-generated'],
 })
 
-export const Default = meta.story({
+export const CategoryTrail = meta.story({
   args: {
     items: [
       { label: 'Home', href: '#home' },

@@ -22,14 +22,14 @@ export const Default = meta.story({
   },
 })
 
-export const AtMaximum = meta.story({
+export const IncreaseDisabledAtMaximum = meta.story({
   args: { defaultValue: 12 },
   play: async ({ canvas }) => {
     await expect(canvas.getByRole('button', { name: 'Increase' })).toBeDisabled()
   },
 })
 
-export const Currency = meta.story({
+export const CurrencyFormat = meta.story({
   args: {
     label: 'Tip',
     defaultValue: 2.5,

@@ -23,7 +23,7 @@ const meta = preview.meta({
   },
 })
 
-export const Default = meta.story({
+export const CartLineQuantity = meta.story({
   play: async ({ args, canvas, userEvent }) => {
     await userEvent.click(canvas.getByRole('button', { name: 'increase quantity by one' }))
     await expect(canvas.getByText('3')).toBeVisible()
@@ -31,14 +31,14 @@ export const Default = meta.story({
   },
 })
 
-export const AtMinimum = meta.story({
+export const DecreaseDisabledAtMinimum = meta.story({
   args: { value: 1 },
   play: async ({ canvas }) => {
     await expect(canvas.getByRole('button', { name: 'decrease quantity by one' })).toBeDisabled()
   },
 })
 
-export const AtMaximum = meta.story({
+export const IncreaseDisabledAtMaximum = meta.story({
   args: { value: 5, max: 5 },
   play: async ({ canvas }) => {
     await expect(canvas.getByRole('button', { name: 'increase quantity by one' })).toBeDisabled()
