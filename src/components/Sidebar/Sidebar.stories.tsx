@@ -6,26 +6,7 @@ import { Body } from '../Body'
 import { Button } from '../Button'
 import { Sidebar } from './Sidebar'
 
-const PlaceOrderFooter = ({ onPlaceOrder }: { onPlaceOrder: () => void }) => {
-  const [isPlacing, setIsPlacing] = useState(false)
-  return (
-    <div>
-      <Body>Total: €8.50</Body>
-      <Button
-        large
-        loading={isPlacing}
-        onClick={() => {
-          setIsPlacing(true)
-          onPlaceOrder()
-        }}
-      >
-        Place order
-      </Button>
-    </div>
-  )
-}
-
-const onPlaceOrder = fn()
+const placeOrder = fn()
 
 const meta = preview.meta({
   component: Sidebar,
@@ -70,7 +51,40 @@ export const WithFooter = meta.story({
 
 /** The checkout button shows a spinner and ignores further clicks while the order is being placed. */
 export const PlacingOrder = meta.story({
-  args: { isOpen: true, footer: <PlaceOrderFooter onPlaceOrder={onPlaceOrder} /> },
+  args: { isOpen: true },
+  // Written out in full, so the snippet agents copy shows where `loading` comes from.
+  render: function Render(args) {
+    const [isOpen, setIsOpen] = useState(args.isOpen)
+    const [isPlacing, setIsPlacing] = useState(false)
+    return (
+      <>
+        <Button onClick={() => setIsOpen(true)}>View order</Button>
+        <Sidebar
+          {...args}
+          isOpen={isOpen}
+          onClose={() => {
+            setIsOpen(false)
+            args.onClose()
+          }}
+          footer={
+            <div>
+              <Body>Total: €8.50</Body>
+              <Button
+                large
+                loading={isPlacing}
+                onClick={() => {
+                  setIsPlacing(true)
+                  placeOrder()
+                }}
+              >
+                Place order
+              </Button>
+            </div>
+          }
+        />
+      </>
+    )
+  },
   play: async ({ canvasElement, userEvent }) => {
     // The panel portals to the body, outside the story's canvas.
     const page = within(canvasElement.ownerDocument.body)
@@ -83,7 +97,7 @@ export const PlacingOrder = meta.story({
 
     // A second click must not place a second order.
     await userEvent.click(button)
-    await expect(onPlaceOrder).toHaveBeenCalledOnce()
+    await expect(placeOrder).toHaveBeenCalledOnce()
   },
 })
 
