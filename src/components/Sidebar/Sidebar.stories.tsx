@@ -6,6 +6,27 @@ import { Body } from '../Body'
 import { Button } from '../Button'
 import { Sidebar } from './Sidebar'
 
+const PlaceOrderFooter = ({ onPlaceOrder }: { onPlaceOrder: () => void }) => {
+  const [isPlacing, setIsPlacing] = useState(false)
+  return (
+    <div>
+      <Body>Total: €8.50</Body>
+      <Button
+        large
+        loading={isPlacing}
+        onClick={() => {
+          setIsPlacing(true)
+          onPlaceOrder()
+        }}
+      >
+        Place order
+      </Button>
+    </div>
+  )
+}
+
+const onPlaceOrder = fn()
+
 const meta = preview.meta({
   component: Sidebar,
   tags: ['ai-generated'],
@@ -44,6 +65,25 @@ export const WithFooter = meta.story({
         <Button large>Checkout</Button>
       </div>
     ),
+  },
+})
+
+/** The checkout button shows a spinner and ignores further clicks while the order is being placed. */
+export const PlacingOrder = meta.story({
+  args: { isOpen: true, footer: <PlaceOrderFooter onPlaceOrder={onPlaceOrder} /> },
+  play: async ({ canvasElement, userEvent }) => {
+    // The panel portals to the body, outside the story's canvas.
+    const page = within(canvasElement.ownerDocument.body)
+    const button = await page.findByRole('button', { name: 'Place order' })
+
+    await userEvent.click(button)
+    await expect(button).toHaveAttribute('aria-busy', 'true')
+    await expect(button).toHaveAccessibleName('Place order')
+    await expect(button).toHaveFocus()
+
+    // A second click must not place a second order.
+    await userEvent.click(button)
+    await expect(onPlaceOrder).toHaveBeenCalledOnce()
   },
 })
 
