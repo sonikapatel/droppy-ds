@@ -1,0 +1,4 @@
+/* Droppy leaves the base font to the app, and parts such as Link inherit it. */
+body {
+  font-family: var(--ds-type-family-body);
+}
