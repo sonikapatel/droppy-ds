@@ -12,6 +12,8 @@
 }
 
 .droppy-Carousel-slide {
+  /* Keeps the gutter inside the slide's share of the row. */
+  box-sizing: border-box;
   flex: 0 0 calc(100% / var(--droppy-Carousel-items-mobile));
   min-width: 0;
   padding-right: var(--ds-space-sm);
