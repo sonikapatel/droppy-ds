@@ -5,6 +5,12 @@ on:
     # This branch has its own history, apart from main's Storybook.
     branches: [claude/droppy-stories]
 
+# Only the newest push may publish. Queued runs can start out of order, and an
+# older one finishing last would put old docs back at the branch's address.
+concurrency:
+  group: chromatic-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   chromatic:
     runs-on: ubuntu-latest
