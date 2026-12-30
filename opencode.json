@@ -3,7 +3,7 @@
   "mcp": {
     "Droppy DS Storybook": {
       "type": "remote",
-      "url": "https://main--6a6b3f5765e7f685e7f73656.chromatic.com/mcp",
+      "url": "https://claude-droppy-stories--6b357c64e77488ee6e822a4b.chromatic.com/mcp",
       "enabled": true,
       "oauth": {
         "clientId": "cdf3737dff9d485485968e50b63fd8b4"
