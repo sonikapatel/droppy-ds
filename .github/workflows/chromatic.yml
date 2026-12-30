@@ -2,7 +2,8 @@ name: Chromatic
 
 on:
   push:
-    branches: [main]
+    # This branch has its own history, apart from main's Storybook.
+    branches: [claude/droppy-stories]
 
 jobs:
   chromatic:
@@ -25,3 +26,5 @@ jobs:
       - uses: chromaui/action@latest
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
+          # Visual changes wait for review in Chromatic instead of failing the run.
+          exitZeroOnChanges: true
