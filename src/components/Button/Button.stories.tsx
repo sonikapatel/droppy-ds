@@ -38,9 +38,9 @@ export const Disabled = meta.story({
 export const CssCheck = meta.story({
   args: { children: 'Order now' },
   play: async ({ canvas }) => {
-    // --ds-color-action-primary → --ds-palette-neutral-950
+    // --ds-color-action-primary → --ds-palette-brand-500
     await expect(getComputedStyle(canvas.getByRole('button')).backgroundColor).toBe(
-      'rgb(32, 32, 32)'
+      'rgb(34, 172, 167)'
     )
   },
 })

@@ -29,19 +29,19 @@
 @property --ds-color-action-on-primary {
   syntax: '<color>';
   inherits: true;
-  initial-value: rgb(100% 100% 100%);
+  initial-value: rgb(12.549% 12.549% 12.549%);
 }
 
 @property --ds-color-action-primary {
   syntax: '<color>';
   inherits: true;
-  initial-value: rgb(12.549% 12.549% 12.549%);
+  initial-value: rgb(13.333% 67.451% 65.49%);
 }
 
 @property --ds-color-action-primary-hover {
   syntax: '<color>';
   inherits: true;
-  initial-value: rgb(17.255% 17.255% 17.255%);
+  initial-value: rgb(12.157% 61.961% 60%);
 }
 
 @property --ds-color-action-progress {
@@ -311,6 +311,12 @@
   syntax: '<color>';
   inherits: true;
   initial-value: rgb(13.333% 67.451% 65.49%);
+}
+
+@property --ds-palette-brand-600 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: rgb(12.157% 61.961% 60%);
 }
 
 @property --ds-palette-brand-dark-100 {
@@ -924,9 +930,9 @@
   --ds-breakpoint-md: 768px;
   --ds-breakpoint-sm: 640px;
   --ds-breakpoint-xl: 1440px;
-  --ds-color-action-on-primary: var(--ds-palette-neutral-0);
-  --ds-color-action-primary: var(--ds-palette-neutral-950);
-  --ds-color-action-primary-hover: var(--ds-palette-neutral-900);
+  --ds-color-action-on-primary: var(--ds-palette-neutral-950);
+  --ds-color-action-primary: var(--ds-palette-brand-500);
+  --ds-color-action-primary-hover: var(--ds-palette-brand-600);
   --ds-color-action-progress: var(--ds-palette-neutral-950);
   --ds-color-action-subtle-hover: var(--ds-palette-neutral-100);
   --ds-color-badge-bg: var(--ds-palette-neutral-150);
@@ -978,6 +984,7 @@
   --ds-palette-brand-300: rgb(29.804% 78.431% 75.294%);
   --ds-palette-brand-400: rgb(21.176% 75.686% 74.902%);
   --ds-palette-brand-500: rgb(13.333% 67.451% 65.49%);
+  --ds-palette-brand-600: rgb(12.157% 61.961% 60%);
   --ds-palette-brand-dark-100: rgb(89.412% 96.863% 73.333%);
   --ds-palette-brand-dark-200: rgb(85.49% 91.765% 68.235%);
   --ds-palette-brand-dark-300: rgb(82.353% 88.627% 60.392%);
@@ -1200,6 +1207,7 @@
   --ds-palette-brand-300: rgb(29.804% 78.431% 75.294%);
   --ds-palette-brand-400: rgb(21.176% 75.686% 74.902%);
   --ds-palette-brand-500: rgb(13.333% 67.451% 65.49%);
+  --ds-palette-brand-600: rgb(12.157% 61.961% 60%);
   --ds-palette-brand-dark-100: rgb(89.412% 96.863% 73.333%);
   --ds-palette-brand-dark-200: rgb(85.49% 91.765% 68.235%);
   --ds-palette-brand-dark-300: rgb(82.353% 88.627% 60.392%);
@@ -1423,6 +1431,7 @@
     --ds-palette-brand-300: rgb(29.804% 78.431% 75.294%);
     --ds-palette-brand-400: rgb(21.176% 75.686% 74.902%);
     --ds-palette-brand-500: rgb(13.333% 67.451% 65.49%);
+    --ds-palette-brand-600: rgb(12.157% 61.961% 60%);
     --ds-palette-brand-dark-100: rgb(89.412% 96.863% 73.333%);
     --ds-palette-brand-dark-200: rgb(85.49% 91.765% 68.235%);
     --ds-palette-brand-dark-300: rgb(82.353% 88.627% 60.392%);

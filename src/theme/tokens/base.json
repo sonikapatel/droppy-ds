@@ -265,6 +265,15 @@
             "hex": "#22aca7"
           }
         },
+        "600": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.12156862745098039, 0.6196078431372549, 0.6],
+            "alpha": 1,
+            "hex": "#1f9e99"
+          }
+        },
         "$description": "Mascot, loading, and celebration moments only — never UI chrome.",
         "shine": {
           "$type": "color",
@@ -409,15 +418,15 @@
       "action": {
         "primary": {
           "$type": "color",
-          "$value": "{ds.palette.neutral.950}"
+          "$value": "{ds.palette.brand.500}"
         },
         "primary-hover": {
           "$type": "color",
-          "$value": "{ds.palette.neutral.900}"
+          "$value": "{ds.palette.brand.600}"
         },
         "on-primary": {
           "$type": "color",
-          "$value": "{ds.palette.neutral.0}"
+          "$value": "{ds.palette.neutral.950}"
         },
         "subtle-hover": {
           "$type": "color",
