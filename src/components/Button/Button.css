@@ -40,6 +40,29 @@
   background-color: transparent;
 }
 
+/* The spinner takes the icon slot, scaled down from its page-level size. Any
+   smaller and the figure reads as a dot; the negative margin keeps the empty
+   space in its drawing from making the button taller. */
+.droppy-Button .droppy-Spinner-graphic {
+  width: 2.25em;
+  height: 2.25em;
+  margin-block: -0.625em;
+}
+
+/* The spinner's brand teal disappears on the teal fill, so it takes the
+   button's text colour, as the icon does. */
+.droppy-Button .droppy-Spinner-dot,
+.droppy-Button .droppy-Spinner-arc {
+  fill: currentcolor;
+}
+
+/* Loading reuses the disabled state to block clicks, but the button is busy,
+   not unavailable, so it keeps its full fill. */
+.droppy-Button--loading[data-disabled] {
+  opacity: 1;
+  cursor: progress;
+}
+
 @media (min-width: 768px) {
   .droppy-Button {
     padding: 0.875rem 1.5rem;
