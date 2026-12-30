@@ -21,7 +21,7 @@ import { ErrorBlock } from '@droppy-ui/design-system'
 
 ## When not to use
 
-- For feedback on something the person just did, such as "Could not place order", use [Toast](?path=/docs/components-toast--docs). An ErrorBlock replaces content; a toast reports on an action and goes away
+- For feedback on something the person just did, such as "Could not place order", keep the page as it is and put a message next to the action, as in [Forms](?path=/docs/guidelines-forms--docs). An ErrorBlock replaces content that could not be shown
 - For a problem with one form field, use the `error` prop of [Input](?path=/docs/components-input--docs), which puts the message next to the field
 - For content that is still loading, use [Skeleton](?path=/docs/components-skeleton--docs) or [Spinner](?path=/docs/components-spinner--docs). An ErrorBlock is for a settled outcome
 - To ask for a decision before continuing, use [Modal](?path=/docs/components-modal--docs)
@@ -31,16 +31,17 @@ import { ErrorBlock } from '@droppy-ui/design-system'
 - Say what happened in the title and what the person can do about it in the body, in plain words
 - Label the button with the recovery it performs, e.g. "Try again" or "Back to home"
 - Give the illustration its own width: the slot spans the full width and does not size what it holds
+- Pass `level={3}` inside a [PageSection](?path=/docs/components-pagesection--docs), whose own title is an `h2`
 - Hide a decorative illustration from assistive technology with `aria-hidden` or an empty `alt`; the title already says what happened
 
-<Canvas of={ErrorBlockStories.Default} />
+<Canvas of={ErrorBlockStories.FailedPageSection} />
 
 ## Don't
 
 - Don't show it without a recovery that works: the button always renders, and one that does nothing leaves people stuck
 - Don't put status codes or technical details in `title` or `body`; customers read both
 - Don't rely on the illustration to carry the message: it is optional and usually hidden from screen readers
-- Don't place it under an `h3` or deeper heading: its title is always an `h2` and would break the page outline
+- Don't leave `level` at its default of 2 under another heading: it would sit beside that heading in the page outline instead of below it
 
 ## Props
 
