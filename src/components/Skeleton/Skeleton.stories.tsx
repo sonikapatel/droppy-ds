@@ -1,4 +1,5 @@
 import preview from '../../../.storybook/preview'
+import { Body } from '../Body'
 import { Card } from '../Card'
 import { Heading } from '../Heading'
 import { Skeleton } from './Skeleton'
@@ -26,8 +27,12 @@ export const LoadingCard = meta.story({
   render: () => (
     <Card padded aria-busy="true" style={{ maxWidth: '20rem' }}>
       <Skeleton height={120} />
-      <Skeleton width="70%" />
-      <Skeleton width="40%" />
+      <Heading level={3} size={5} aria-label="Loading restaurant name">
+        <Skeleton width="70%" />
+      </Heading>
+      <Body size="S">
+        <Skeleton width="40%" />
+      </Body>
     </Card>
   ),
 })

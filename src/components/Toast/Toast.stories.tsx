@@ -15,6 +15,23 @@ const AddToCart = () => {
   )
 }
 
+const PlaceOrder = () => {
+  const toast = useToast()
+  return (
+    <Button
+      onClick={() =>
+        toast.promise(Promise.resolve(), {
+          loading: { title: 'Placing your order' },
+          success: { title: 'Order placed', description: 'Your food is on its way.' },
+          error: { type: 'error', title: 'Order not placed', description: 'Nothing was charged.' },
+        })
+      }
+    >
+      Place order
+    </Button>
+  )
+}
+
 const meta = preview.meta({
   component: ToastProvider,
   tags: ['ai-generated'],
@@ -38,5 +55,16 @@ export const DismissedWithButton = meta.story({
     await userEvent.click(canvas.getByRole('button', { name: 'Add to cart' }))
     await userEvent.click(await page.findByText('Dismiss'))
     await waitFor(() => expect(page.queryByText('Cheeseburger, 1 item')).not.toBeInTheDocument())
+  },
+})
+
+/** One toast follows the work: it starts as "Placing your order" and ends with the outcome. */
+export const OrderPlacedWithPromise = meta.story({
+  args: { children: <PlaceOrder /> },
+  play: async ({ canvas, canvasElement, userEvent }) => {
+    const page = within(canvasElement.ownerDocument.body)
+    await userEvent.click(canvas.getByRole('button', { name: 'Place order' }))
+    await expect(await page.findByRole('dialog', { name: 'Order placed' })).toBeInTheDocument()
+    await waitFor(() => expect(page.getByText('Your food is on its way.')).toBeVisible())
   },
 })

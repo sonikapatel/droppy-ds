@@ -46,11 +46,11 @@ export const ConfirmAndCancelPair = meta.story({
   ),
 })
 
-/** Clicks do nothing while loading, but the button keeps its name and focus. */
+/** Clicks do nothing while loading, but the button keeps its label and focus. */
 export const Loading = meta.story({
-  args: { children: 'Placing order', loading: true },
+  args: { children: 'Place order', loading: true },
   play: async ({ args, canvas, userEvent }) => {
-    const button = canvas.getByRole('button', { name: 'Placing order' })
+    const button = canvas.getByRole('button', { name: 'Place order' })
     await expect(button).toHaveAttribute('aria-busy', 'true')
     await userEvent.tab()
     await expect(button).toHaveFocus()
@@ -61,7 +61,7 @@ export const Loading = meta.story({
 
 /** The spinner takes the icon's place. */
 export const LoadingReplacesIcon = meta.story({
-  args: { children: 'Adding to cart', icon: 'cart', loading: true },
+  args: { children: 'Add to cart', icon: 'cart', loading: true },
 })
 
 /** Fails if the preview stops loading Droppy's tokens or theme stylesheet. */

@@ -13,11 +13,38 @@ import { ToastProvider, useToast } from '@droppy-ui/design-system'
 
 <Canvas of={ToastStories.AddedToCart} />
 
+Raise one with `add`, from any component beneath the provider:
+
+```tsx
+const toast = useToast()
+
+toast.add({ title: 'Added to cart', description: 'Cheeseburger, 1 item' })
+toast.add({
+  type: 'error',
+  title: 'Promo code not applied',
+  description: 'Check the code and try again.',
+})
+```
+
+Or let `promise` follow background work from start to finish. It hands the promise back, so a failure still has to be caught:
+
+```tsx
+toast
+  .promise(placeOrder(), {
+    loading: { title: 'Placing your order' },
+    success: { title: 'Order placed', description: 'Your food is on its way.' },
+    error: { type: 'error', title: 'Order not placed', description: 'Nothing was charged.' },
+  })
+  .catch(() => setOrderFailed(true))
+```
+
+<Canvas of={ToastStories.OrderPlacedWithPromise} />
+
 ## When to use
 
 - Confirming an action that already succeeded, without interrupting: "Added to cart", "Address saved"
 - Reporting how background work ended, with `useToast().promise`: placing an order, applying a promo code
-- Telling the person that an action failed and what to do next, with `type: 'error'`
+- Announcing that an action failed, with `type: 'error'`, next to a message that stays on the page
 
 ## When not to use
 
@@ -31,11 +58,12 @@ import { ToastProvider, useToast } from '@droppy-ui/design-system'
 - Render one `ToastProvider` at the root of the app, and call `useToast()` only in components beneath it
 - Give every toast a `title`; it is the toast's accessible name, and a toast without one is exposed as an unnamed dialog
 - Keep the title to a few words and put any detail in `description`
-- Use `type: 'error'` for failures, so the text takes the error colour, and say what to do next
+- Use `type: 'error'` for failures, so the text takes the error colour, and keep the message on the page too, as in [Forms](?path=/docs/guidelines-forms--docs)
 - Pass `timeout: 0` to `add` for the rare toast that must stay until the person dismisses it
 
 ## Don't
 
+- Don't pass plain strings to `promise`: a string becomes the description, which leaves the toast without a title
 - Don't use a toast for something the person must act on; it disappears on its own and its only control is "Dismiss"
 - Don't raise a toast for every routine event; past the provider's `limit`, older toasts are hidden
 - Don't render a second `ToastProvider` further down the tree; each provider keeps its own separate stack

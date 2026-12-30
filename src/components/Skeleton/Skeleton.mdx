@@ -31,7 +31,7 @@ import { Skeleton } from '@droppy-ui/design-system'
 - Mirror the real layout: one Skeleton per heading, line and image, with widths close to the content that replaces them
 - Mark the container that holds the placeholders with `aria-busy="true"`: Skeleton is `aria-hidden` and announces nothing itself
 - Leave `height` unset for text so it follows the font size of the element it sits in; set pixel sizes only for media
-- Add `aria-hidden` to a heading while a Skeleton is its only content, so screen readers do not land on an empty heading
+- Give a heading an `aria-label` such as "Loading restaurant name" while a Skeleton is its only content, so screen readers do not land on an empty heading
 
 <Canvas of={SkeletonStories.InHeading} />
 

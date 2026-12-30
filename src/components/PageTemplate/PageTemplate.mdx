@@ -29,7 +29,7 @@ import { PageTemplate } from '@droppy-ui/design-system'
 
 - Render one PageTemplate per page: it owns the page's single `<main>` landmark
 - Wrap what you pass to `header` and `footer` in your own `<header>` and `<footer>` elements: the template adds no landmark around the slots
-- Put everything specific to the page, including its `h1`, in children so it lands inside `<main>`
+- Put everything specific to the page, including its `h1` and any [TopBanner](?path=/docs/components-topbanner--docs), in children so it lands inside `<main>`
 - Pass the same header and footer on every page, so only the content changes as people navigate
 
 ## Don't

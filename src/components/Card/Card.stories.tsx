@@ -1,7 +1,10 @@
 import preview from '../../../.storybook/preview'
+import { fn } from 'storybook/test'
+
 import { Badge } from '../Badge'
 import { Body } from '../Body'
 import { Heading } from '../Heading'
+import { Link } from '../Link'
 import { Review } from '../Review'
 import { Card } from './Card'
 
@@ -22,7 +25,21 @@ export const Padded = meta.story()
 
 export const WithoutPadding = meta.story({ args: { padded: false } })
 
-export const Interactive = meta.story({ args: { interactive: true } })
+/** The link is what keyboard users reach; the card's `onClick` only enlarges the target. */
+export const Interactive = meta.story({
+  args: {
+    interactive: true,
+    onClick: fn(),
+    children: (
+      <>
+        <Heading level={2} size={4}>
+          <Link href="#burger-kingdom">Burger Kingdom</Link>
+        </Heading>
+        <Body size="S">Burgers and shakes, made to order.</Body>
+      </>
+    ),
+  },
+})
 
 export const RestaurantTile = meta.story({
   args: {

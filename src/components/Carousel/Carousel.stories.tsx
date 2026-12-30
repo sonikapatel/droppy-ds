@@ -42,6 +42,27 @@ const meta = preview.meta({
 /** An arrow only renders while there is somewhere to scroll in that direction. */
 export const RestaurantCardsWithArrows = meta.story({
   parameters: dimmedSlideContrast,
+  // Its data is inline, so the snippet agents copy is complete.
+  render: function Render({ itemsPerView }) {
+    const restaurants = [
+      { name: 'Burger Kingdom', rating: 4.5 },
+      { name: 'Pizza Palace', rating: 4.2 },
+      { name: 'Sushi Station', rating: 5 },
+      { name: 'Taco Town', rating: 3.8 },
+    ]
+    return (
+      <Carousel itemsPerView={itemsPerView}>
+        {restaurants.map(({ name, rating }) => (
+          <Card key={name} padded>
+            <Heading level={3} size={5}>
+              {name}
+            </Heading>
+            <Review rating={rating} />
+          </Card>
+        ))}
+      </Carousel>
+    )
+  },
   play: async ({ canvas, userEvent }) => {
     const next = await canvas.findByRole('button', { name: 'Next' })
     await expect(canvas.queryByRole('button', { name: 'Previous' })).not.toBeInTheDocument()

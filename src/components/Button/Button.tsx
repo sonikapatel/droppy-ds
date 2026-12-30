@@ -19,10 +19,10 @@ type DefaultProps = {
   iconSize?: number
   /** Blocks activation and dims the button. Say nearby why the action is unavailable. */
   disabled?: boolean
-  /** The label. Name the outcome ("Place order"), not the gesture ("Click here"). */
   /** Shows a spinner in the icon slot and blocks clicks while the action is pending.
    *  The button keeps its label and stays focusable. */
   loading?: boolean
+  /** The label. Name the outcome ("Place order"), not the gesture ("Click here"). */
   children?: ReactNode
   /** Called when the button is activated by pointer or keyboard. Not called while disabled. */
   onClick?: () => void

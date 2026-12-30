@@ -30,8 +30,9 @@ import { PageSection } from '@droppy-ui/design-system'
 
 - Give every section a short title that names its content: it is the `h2` people scan and screen reader users jump between
 - Label the top action with where it leads, e.g. "View all restaurants"
+- Put it straight in the page, not inside a [Container](?path=/docs/components-container--docs): it brings its own side padding and 1600px cap, so nesting the two indents its title
 - Set the vertical gap between stacked sections on their parent: on desktop a section has no vertical padding of its own
-- Start headings inside the section at level 3, below the section's own `h2`
+- Start headings inside the section at level 3, below the section's own `h2`. That includes `level={3}` on an [ErrorBlock](?path=/docs/components-errorblock--docs)
 - Keep the title while content is loading or empty, and show placeholders or a short explanation as children
 
 ## Don't

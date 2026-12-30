@@ -37,6 +37,7 @@ import { Input } from '@droppy-ui/design-system'
 
 ## Don't
 
+- Don't use `error` for a failure of the whole form, such as an order that did not go through. See [Forms](?path=/docs/guidelines-forms--docs)
 - Don't use `placeholder` as the label: it disappears as soon as the person types
 - Don't add your own spacing or wrapper to make room for an error; the slot is always mounted, so the form never jumps
 - Don't signal an error with a border or text colour through `className`: validity is carried by the message, and the input has no border by design

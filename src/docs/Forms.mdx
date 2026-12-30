@@ -1,0 +1,26 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks'
+import * as InputStories from '../components/Input/Input.stories'
+
+<Meta title="Guidelines/Forms" />
+
+# Forms
+
+How fields, buttons and errors fit together. Droppy has no form component: compose one from [Input](?path=/docs/components-input--docs), [Select](?path=/docs/components-select--docs) and [Button](?path=/docs/components-button--docs) in a `<form>`.
+
+<Canvas of={InputStories.DeliveryForm} />
+
+## Do
+
+- Stack fields directly under each other. Every field already reserves the gap below it for its error
+- End with a `clear` way back, then one filled submit button with `type="submit"`
+- Set `loading` on the submit button while the form is being sent: it blocks a second submit and keeps its label and focus
+- Show a field's problem in its own `error`, worded as the fix, together with `aria-invalid`
+- Show a failure of the whole form above its buttons, in a `Body` with `role="alert"` and the error colour. Say what happened and what to do next
+- Keep everything the person typed when sending fails
+
+## Don't
+
+- Don't report a failure only in a [Toast](?path=/docs/components-toast--docs): it leaves on its own. A toast may repeat the message, not replace it
+- Don't replace the form with an [ErrorBlock](?path=/docs/components-errorblock--docs): it takes away what the person typed
+- Don't disable the submit button until the form is valid. Let people submit, then show what to fix
+- Don't set `loading` and leave it on after a failure: people could not try again

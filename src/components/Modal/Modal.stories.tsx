@@ -14,36 +14,36 @@ const meta = preview.meta({
     isOpen: false,
     onClose: fn(),
     'aria-label': 'Remove this item?',
-    // Modal leaves content padding to the caller.
-    children: (
-      <div style={{ padding: 'var(--ds-space-md)' }}>
-        <Heading level={2} size={4}>
-          Remove this item?
-        </Heading>
-        <Body>The cheeseburger will be taken out of your order.</Body>
-        <Button large>Remove</Button>
-      </div>
-    ),
+    children: null,
   },
   render: function Render(args) {
     const [isOpen, setIsOpen] = useState(args.isOpen)
+    const close = () => {
+      setIsOpen(false)
+      args.onClose()
+    }
     return (
       <>
         <Button onClick={() => setIsOpen(true)}>Remove item</Button>
-        <Modal
-          {...args}
-          isOpen={isOpen}
-          onClose={() => {
-            setIsOpen(false)
-            args.onClose()
-          }}
-        />
+        <Modal {...args} isOpen={isOpen} onClose={close}>
+          {/* Modal leaves content padding to the caller. */}
+          <div style={{ padding: 'var(--ds-space-md)' }}>
+            <Heading level={2} size={4}>
+              Remove this item?
+            </Heading>
+            <Body>The cheeseburger will be taken out of your order.</Body>
+            <Button large onClick={close}>
+              Remove
+            </Button>
+          </div>
+        </Modal>
       </>
     )
   },
 })
 
-export const Open = meta.story({ args: { isOpen: true } })
+// Same code as OpenAndClose, so agents only get that one.
+export const Open = meta.story({ tags: ['!manifest'], args: { isOpen: true } })
 
 export const OpenAndClose = meta.story({
   play: async ({ args, canvas, canvasElement, userEvent }) => {
