@@ -505,7 +505,7 @@
         },
         "fill": {
           "$type": "color",
-          "$value": "{ds.palette.neutral.950}"
+          "$value": "{ds.palette.brand.500}"
         }
       }
     },

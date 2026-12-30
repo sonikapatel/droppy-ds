@@ -119,7 +119,7 @@
 @property --ds-color-progress-fill {
   syntax: '<color>';
   inherits: true;
-  initial-value: rgb(12.549% 12.549% 12.549%);
+  initial-value: rgb(13.333% 67.451% 65.49%);
 }
 
 @property --ds-color-progress-track {
@@ -945,7 +945,7 @@
   --ds-color-focus-halo: var(--ds-palette-blue-100);
   --ds-color-focus-ring: var(--ds-palette-blue-400);
   --ds-color-icon-default: var(--ds-palette-neutral-900);
-  --ds-color-progress-fill: var(--ds-palette-neutral-950);
+  --ds-color-progress-fill: var(--ds-palette-brand-500);
   --ds-color-progress-track: var(--ds-palette-neutral-100);
   --ds-color-skeleton-base: var(--ds-palette-neutral-150);
   --ds-color-skeleton-highlight: var(--ds-palette-neutral-100);
