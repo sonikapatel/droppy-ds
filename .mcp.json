@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "Droppy DS Storybook": {
+      "url": "https://main--6a6b3f5765e7f685e7f73656.chromatic.com/mcp",
+      "type": "http",
+      "oauth": {
+        "clientId": "cdf3737dff9d485485968e50b63fd8b4"
+      }
+    }
+  }
+}
