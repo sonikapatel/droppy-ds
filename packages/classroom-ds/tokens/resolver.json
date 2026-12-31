@@ -1,0 +1,40 @@
+{
+  "version": "2025.10",
+  "name": "classroom",
+  "description": "Classroom design tokens: primitives, then semantics, then a theme.",
+  "sets": {
+    "primitive": {
+      "sources": [
+        {
+          "$ref": "./primitive.json"
+        }
+      ]
+    },
+    "semantic": {
+      "sources": [
+        {
+          "$ref": "./semantic.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "theme": {
+      "default": "light",
+      "contexts": {
+        "light": []
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/primitive"
+    },
+    {
+      "$ref": "#/sets/semantic"
+    },
+    {
+      "$ref": "#/modifiers/theme"
+    }
+  ]
+}

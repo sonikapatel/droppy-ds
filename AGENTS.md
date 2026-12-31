@@ -10,6 +10,8 @@ Instructions for AI agents working in this repository — fixing bugs, creating 
 | Mealdrop  | [storybookjs/mealdrop](https://github.com/storybookjs/mealdrop)   | The consumer app. Branch [`agentic-reference/droppy`](https://github.com/storybookjs/mealdrop/tree/agentic-reference/droppy) is the arm that consumes this package, and the source for example-story content. |
 | DropBoard | —                                                       | Mealdrop Corp's restaurant-partner back office. No repository; it lives in these docs as the second brand the system serves.                                                                             |
 
+**`packages/classroom-ds` is a separate design system** with its own tokens and rules. When you work there, follow [its AGENTS.md](packages/classroom-ds/AGENTS.md) and not the Droppy rules below.
+
 ## Before you start
 
 1. **Read the guidelines relevant to your change.** They are the source of truth, not suggestions:

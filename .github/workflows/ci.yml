@@ -32,6 +32,10 @@ jobs:
 
       - run: pnpm lint
 
+      - run: pnpm --filter classroom-ds check
+
+      - run: pnpm --filter classroom-ds test
+
       - run: pnpm exec playwright install --with-deps chromium
 
       - run: pnpm test:ci

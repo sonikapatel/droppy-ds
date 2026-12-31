@@ -1,0 +1,875 @@
+{
+  "cds": {
+    "color": {
+      "$type": "color",
+      "surface": {
+        "page": {
+          "$value": "{cds.primitive.color.neutral.50}",
+          "$description": "Page background, center of the radial fade."
+        },
+        "page-edge": {
+          "$value": "{cds.primitive.color.blue.100}",
+          "$description": "Page background, outer edge of the radial fade. Never a flat fill."
+        },
+        "raised": {
+          "$value": "{cds.primitive.color.neutral.0}",
+          "$description": "Header, tool rail, dock, menus, side panes and dialogs."
+        },
+        "inverse": {
+          "$value": "{cds.primitive.color.neutral.900}",
+          "$description": "Dark messages and tooltips. Pair with color.text.on-inverse."
+        },
+        "placeholder": {
+          "$value": "{cds.primitive.color.blue.50}",
+          "$description": "Fill behind an app picture that has not loaded."
+        },
+        "added": {
+          "$value": "{cds.primitive.color.blue.50}",
+          "$description": "Row or tile that was just added."
+        },
+        "backdrop": {
+          "$value": "{cds.primitive.color.alpha.neutral-950-40}",
+          "$description": "Dims the page behind a dialog."
+        }
+      },
+      "text": {
+        "primary": {
+          "$value": "{cds.primitive.color.neutral.900}",
+          "$description": "Headings, app names, body text and icons."
+        },
+        "secondary": {
+          "$value": "{cds.primitive.color.neutral.600}",
+          "$description": "Counts, hints and other supporting text."
+        },
+        "on-inverse": {
+          "$value": "{cds.primitive.color.neutral.50}",
+          "$description": "Text on color.surface.inverse."
+        },
+        "error": {
+          "$value": "{cds.primitive.color.red.700}",
+          "$description": "Error message text. Always pair with words, never color alone."
+        }
+      },
+      "action": {
+        "primary": {
+          "rest": {
+            "$value": "{cds.primitive.color.blue.600}",
+            "$description": "Fill of the one main button on a screen."
+          },
+          "hover": {
+            "$value": "{cds.primitive.color.blue.700}",
+            "$description": "Main button fill on hover."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.blue.800}",
+            "$description": "Main button fill while pressed."
+          }
+        },
+        "on-primary": {
+          "rest": {
+            "$value": "{cds.primitive.color.neutral.0}",
+            "$description": "Text and icons on color.action.primary and color.action.outline-fill, in every state."
+          }
+        },
+        "ink": {
+          "rest": {
+            "$value": "{cds.primitive.color.blue.600}",
+            "$description": "Text and icons of outlined buttons, text buttons and links, at rest and on hover."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.neutral.900}",
+            "$description": "Text and icons of a text button while pressed. Blue would be too faint on color.action.quiet.pressed."
+          }
+        },
+        "quiet": {
+          "hover": {
+            "$value": "{cds.primitive.color.blue.50}",
+            "$description": "Fill behind a text or icon button on hover. No fill at rest."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.blue.150}",
+            "$description": "Fill behind a text or icon button while pressed. Pair with color.action.ink.pressed."
+          }
+        },
+        "outline": {
+          "rest": {
+            "$value": "{cds.primitive.color.blue.600}",
+            "$description": "Outline of a secondary button, at rest and on hover."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.blue.700}",
+            "$description": "Outline of a secondary button while pressed."
+          }
+        },
+        "outline-fill": {
+          "hover": {
+            "$value": "{cds.primitive.color.blue.600}",
+            "$description": "Fill of a secondary button on hover. Its text turns to color.action.on-primary. No fill at rest."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.blue.700}",
+            "$description": "Fill of a secondary button while pressed."
+          }
+        },
+        "inverse-ink": {
+          "rest": {
+            "$value": "{cds.primitive.color.blue.250}",
+            "$description": "Text and icons of a button on color.surface.inverse."
+          }
+        },
+        "inverse-quiet": {
+          "hover": {
+            "$value": "{cds.primitive.color.alpha.neutral-50-14}",
+            "$description": "Fill behind a button on color.surface.inverse, on hover."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.alpha.neutral-50-28}",
+            "$description": "Fill behind a button on color.surface.inverse, while pressed."
+          }
+        }
+      },
+      "item": {
+        "default": {
+          "hover": {
+            "$value": "{cds.primitive.color.blue.100}",
+            "$description": "Hover shape of an app, folder, list row or menu row. No fill at rest."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.blue.200}",
+            "$description": "Same shape while pressed."
+          }
+        },
+        "current": {
+          "rest": {
+            "$value": "{cds.primitive.color.blue.100}",
+            "$description": "The page or tool the student is on now."
+          },
+          "hover": {
+            "$value": "{cds.primitive.color.blue.200}",
+            "$description": "Current item on hover."
+          },
+          "pressed": {
+            "$value": "{cds.primitive.color.blue.300}",
+            "$description": "Current item while pressed. Pair with color.text.primary only: secondary text is too faint here."
+          }
+        }
+      },
+      "border": {
+        "divider": {
+          "$value": "{cds.primitive.color.neutral.300}",
+          "$description": "Decorative lines: header, tool rail, dock and panel edges. Below 3:1, so never the only edge of a control."
+        },
+        "control": {
+          "$value": "{cds.primitive.color.neutral.600}",
+          "$description": "Outline of search, text fields and checkboxes."
+        },
+        "selected": {
+          "$value": "{cds.primitive.color.blue.600}",
+          "$description": "Ring around a chosen item."
+        },
+        "overlay": {
+          "$value": "{cds.primitive.color.blue.600}",
+          "$description": "Outline of menus, dialogs and the search dropdown."
+        },
+        "error": {
+          "$value": "{cds.primitive.color.red.700}",
+          "$description": "Outline of a field with an error."
+        }
+      },
+      "focus": {
+        "ring": {
+          "$value": "{cds.primitive.color.neutral.900}",
+          "$description": "Keyboard focus ring on every light surface."
+        },
+        "ring-on-inverse": {
+          "$value": "{cds.primitive.color.neutral.50}",
+          "$description": "Keyboard focus ring on color.surface.inverse."
+        }
+      },
+      "marker": {
+        "favorite": {
+          "$value": "{cds.primitive.color.yellow.400}",
+          "$description": "Favorite star fill. Always outlined in color.text.primary, because the fill alone is too light."
+        }
+      },
+      "category": {
+        "1": {
+          "back": {
+            "$value": "{cds.primitive.color.amber.500}",
+            "$description": "Back panel of a class folder in slot 1, suggested for English. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.amber.200}",
+            "$description": "See-through front pocket of a class folder in slot 1, suggested for English. Pair with color.text.primary."
+          }
+        },
+        "2": {
+          "back": {
+            "$value": "{cds.primitive.color.lime.500}",
+            "$description": "Back panel of a class folder in slot 2, suggested for Science. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.lime.200}",
+            "$description": "See-through front pocket of a class folder in slot 2, suggested for Science. Pair with color.text.primary."
+          }
+        },
+        "3": {
+          "back": {
+            "$value": "{cds.primitive.color.orange.500}",
+            "$description": "Back panel of a class folder in slot 3, suggested for History. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.orange.200}",
+            "$description": "See-through front pocket of a class folder in slot 3, suggested for History. Pair with color.text.primary."
+          }
+        },
+        "4": {
+          "back": {
+            "$value": "{cds.primitive.color.sky.500}",
+            "$description": "Back panel of a class folder in slot 4, suggested for Math. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.sky.200}",
+            "$description": "See-through front pocket of a class folder in slot 4, suggested for Math. Pair with color.text.primary."
+          }
+        },
+        "5": {
+          "back": {
+            "$value": "{cds.primitive.color.violet.500}",
+            "$description": "Back panel of a class folder in slot 5, suggested for Music. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.violet.200}",
+            "$description": "See-through front pocket of a class folder in slot 5, suggested for Music. Pair with color.text.primary."
+          }
+        },
+        "6": {
+          "back": {
+            "$value": "{cds.primitive.color.green.500}",
+            "$description": "Back panel of a class folder in slot 6, suggested for Languages. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.green.200}",
+            "$description": "See-through front pocket of a class folder in slot 6, suggested for Languages. Pair with color.text.primary."
+          }
+        },
+        "7": {
+          "back": {
+            "$value": "{cds.primitive.color.pink.500}",
+            "$description": "Back panel of a class folder in slot 7, suggested for Art. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.pink.200}",
+            "$description": "See-through front pocket of a class folder in slot 7, suggested for Art. Pair with color.text.primary."
+          }
+        },
+        "8": {
+          "back": {
+            "$value": "{cds.primitive.color.teal.500}",
+            "$description": "Back panel of a class folder in slot 8, suggested for Technology. Not for text."
+          },
+          "front": {
+            "$value": "{cds.primitive.color.teal.200}",
+            "$description": "See-through front pocket of a class folder in slot 8, suggested for Technology. Pair with color.text.primary."
+          }
+        }
+      }
+    },
+    "type": {
+      "$type": "typography",
+      "greeting": {
+        "default": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.display}",
+            "fontWeight": "{cds.primitive.font.weight.extrabold}",
+            "fontSize": "{cds.primitive.font.size.32}",
+            "lineHeight": 1,
+            "letterSpacing": {
+              "value": -0.02,
+              "unit": "rem"
+            }
+          },
+          "$description": "Page greeting. Once per page."
+        },
+        "tall": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.display}",
+            "fontWeight": "{cds.primitive.font.weight.extrabold}",
+            "fontSize": "{cds.primitive.font.size.40}",
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": -0.025,
+              "unit": "rem"
+            }
+          },
+          "$description": "Page greeting when the window is taller than 841px."
+        },
+        "phone": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.display}",
+            "fontWeight": "{cds.primitive.font.weight.extrabold}",
+            "fontSize": "{cds.primitive.font.size.32}",
+            "lineHeight": 1.25,
+            "letterSpacing": {
+              "value": -0.02,
+              "unit": "rem"
+            }
+          },
+          "$description": "Page greeting at phone width, where it can wrap."
+        }
+      },
+      "title": {
+        "lg": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.display}",
+            "fontWeight": "{cds.primitive.font.weight.extrabold}",
+            "fontSize": "{cds.primitive.font.size.24}",
+            "lineHeight": 1.3334,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Dialog title."
+        },
+        "md": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.display}",
+            "fontWeight": "{cds.primitive.font.weight.extrabold}",
+            "fontSize": "{cds.primitive.font.size.20}",
+            "lineHeight": 1.2,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Section and side pane title."
+        },
+        "sm": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.display}",
+            "fontWeight": "{cds.primitive.font.weight.extrabold}",
+            "fontSize": "{cds.primitive.font.size.16}",
+            "lineHeight": 1.5,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Workspace name in the header."
+        },
+        "sm-tight": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.display}",
+            "fontWeight": "{cds.primitive.font.weight.extrabold}",
+            "fontSize": "{cds.primitive.font.size.16}",
+            "lineHeight": 1.25,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Workspace name on narrow screens, where it wraps."
+        }
+      },
+      "label": {
+        "md": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.semibold}",
+            "fontSize": "{cds.primitive.font.size.16}",
+            "lineHeight": 1.5,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Buttons, menu rows and field labels."
+        },
+        "md-tight": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.semibold}",
+            "fontSize": "{cds.primitive.font.size.16}",
+            "lineHeight": 1.25,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Names in list rows that wrap."
+        },
+        "sm": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.semibold}",
+            "fontSize": "{cds.primitive.font.size.14}",
+            "lineHeight": 1.4286,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Header tools and tooltips."
+        },
+        "sm-tight": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.semibold}",
+            "fontSize": "{cds.primitive.font.size.14}",
+            "lineHeight": 1.1429,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "App and folder names under a picture, on up to two lines."
+        }
+      },
+      "body": {
+        "md": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.regular}",
+            "fontSize": "{cds.primitive.font.size.16}",
+            "lineHeight": 1.5,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Sentences and typed text."
+        },
+        "md-tight": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.regular}",
+            "fontSize": "{cds.primitive.font.size.16}",
+            "lineHeight": 1.25,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "The line under the greeting in short windows."
+        },
+        "sm": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.regular}",
+            "fontSize": "{cds.primitive.font.size.14}",
+            "lineHeight": 1.4286,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Counts, hints and row details. The smallest reading size."
+        },
+        "sm-tight": {
+          "$value": {
+            "fontFamily": "{cds.primitive.font.family.text}",
+            "fontWeight": "{cds.primitive.font.weight.regular}",
+            "fontSize": "{cds.primitive.font.size.14}",
+            "lineHeight": 1.1429,
+            "letterSpacing": {
+              "value": 0,
+              "unit": "rem"
+            }
+          },
+          "$description": "Count on a folder front."
+        }
+      }
+    },
+    "space": {
+      "inset": {
+        "$type": "dimension",
+        "xs": {
+          "$value": "{cds.primitive.dimension.4}",
+          "$description": "Padding inside tooltips."
+        },
+        "sm": {
+          "$value": "{cds.primitive.dimension.8}",
+          "$description": "Padding inside tiles, rows, menus, the dock and snug buttons."
+        },
+        "md": {
+          "$value": "{cds.primitive.dimension.12}",
+          "$description": "Padding inside messages, and tooltip sides."
+        },
+        "lg": {
+          "$value": "{cds.primitive.dimension.16}",
+          "$description": "Side padding of rows, fields and secondary buttons."
+        },
+        "xl": {
+          "$value": "{cds.primitive.dimension.24}",
+          "$description": "Padding inside dialogs, and main button sides."
+        }
+      },
+      "gap": {
+        "$type": "dimension",
+        "2xs": {
+          "$value": "{cds.primitive.dimension.2}",
+          "$description": "Between menu rows."
+        },
+        "xs": {
+          "$value": "{cds.primitive.dimension.4}",
+          "$description": "Between marks on an app, and between checklist rows."
+        },
+        "sm": {
+          "$value": "{cds.primitive.dimension.8}",
+          "$description": "Icon to words, button to button, label to field, heading to content."
+        },
+        "md": {
+          "$value": "{cds.primitive.dimension.12}",
+          "$description": "Icon to words in a menu, and trigger to dropdown."
+        },
+        "lg": {
+          "$value": "{cds.primitive.dimension.16}",
+          "$description": "App to app, picture to words, header parts, and section to section."
+        },
+        "xl": {
+          "$value": "{cds.primitive.dimension.24}",
+          "$description": "Section to section in tall windows, and between dialog parts."
+        }
+      },
+      "page": {
+        "$type": "dimension",
+        "top": {
+          "$value": "{cds.primitive.dimension.48}",
+          "$description": "Above the greeting."
+        },
+        "top-short": {
+          "$value": "{cds.primitive.dimension.32}",
+          "$description": "Above the greeting in short windows."
+        },
+        "top-shortest": {
+          "$value": "{cds.primitive.dimension.16}",
+          "$description": "Above the greeting in very short windows."
+        },
+        "side": {
+          "$value": "{cds.primitive.dimension.32}",
+          "$description": "Page side gutter."
+        },
+        "side-phone": {
+          "$value": "{cds.primitive.dimension.24}",
+          "$description": "Page side gutter at phone width."
+        },
+        "dock": {
+          "$value": "{cds.primitive.dimension.16}",
+          "$description": "Under the floating dock."
+        },
+        "dock-short": {
+          "$value": "{cds.primitive.dimension.8}",
+          "$description": "Under the floating dock in short windows."
+        }
+      }
+    },
+    "size": {
+      "target": {
+        "$type": "dimension",
+        "min": {
+          "$value": "{cds.primitive.dimension.44}",
+          "$description": "Smallest press area. The visible shape can be smaller."
+        }
+      },
+      "control": {
+        "$type": "dimension",
+        "sm": {
+          "$value": "{cds.primitive.dimension.40}",
+          "$description": "Height of secondary buttons."
+        },
+        "md": {
+          "$value": "{cds.primitive.dimension.48}",
+          "$description": "Height of main buttons, fields and header tools."
+        }
+      },
+      "icon": {
+        "$type": "dimension",
+        "sm": {
+          "$value": "{cds.primitive.dimension.16}",
+          "$description": "Small interface icon, such as a chevron."
+        },
+        "md": {
+          "$value": "{cds.primitive.dimension.20}",
+          "$description": "Default interface icon."
+        },
+        "lg": {
+          "$value": "{cds.primitive.dimension.24}",
+          "$description": "Icon beside a section title."
+        }
+      },
+      "app-icon": {
+        "$type": "dimension",
+        "xs": {
+          "$value": "{cds.primitive.dimension.36}",
+          "$description": "App picture on the fullest or shortest page, and in the dock on laptops."
+        },
+        "sm": {
+          "$value": "{cds.primitive.dimension.40}",
+          "$description": "App picture on a full 1366 x 820 page."
+        },
+        "md": {
+          "$value": "{cds.primitive.dimension.44}",
+          "$description": "App picture in the dock on large screens."
+        },
+        "lg": {
+          "$value": "{cds.primitive.dimension.48}",
+          "$description": "App picture on a page with room to spare."
+        },
+        "xl": {
+          "$value": "{cds.primitive.dimension.56}",
+          "$description": "App picture on large screens."
+        }
+      },
+      "app-tile": {
+        "$type": "dimension",
+        "width": {
+          "$value": "{cds.primitive.dimension.96}",
+          "$description": "Width of an app with its name. The same everywhere apps appear."
+        }
+      },
+      "layout": {
+        "$type": "dimension",
+        "header": {
+          "$value": "{cds.primitive.dimension.64}",
+          "$description": "Header height."
+        },
+        "tool-rail": {
+          "$value": "{cds.primitive.dimension.72}",
+          "$description": "Width of the tool rail on the right."
+        }
+      }
+    },
+    "radius": {
+      "control": {
+        "$type": "dimension",
+        "$value": "{cds.primitive.dimension.999}",
+        "$description": "Buttons, fields and round marks."
+      },
+      "container": {
+        "$type": "dimension",
+        "$value": "{cds.primitive.dimension.24}",
+        "$description": "App and folder hover shapes, rows, menus and dialogs."
+      },
+      "dock": {
+        "$type": "dimension",
+        "$value": "{cds.primitive.dimension.32}",
+        "$description": "The floating dock."
+      },
+      "small": {
+        "$type": "dimension",
+        "$value": "{cds.primitive.dimension.8}",
+        "$description": "Checkboxes and tooltips."
+      },
+      "app-icon": {
+        "$type": "string",
+        "$value": "28%",
+        "$description": "App pictures, at any size."
+      }
+    },
+    "border-width": {
+      "$type": "dimension",
+      "default": {
+        "$value": "{cds.primitive.dimension.1}",
+        "$description": "Controls, dividers and tiles."
+      },
+      "strong": {
+        "$value": "{cds.primitive.dimension.2}",
+        "$description": "Checkboxes, menus, dialogs and chosen items."
+      },
+      "panel": {
+        "$value": "{cds.primitive.dimension.3}",
+        "$description": "Search dropdown."
+      }
+    },
+    "focus-width": {
+      "$type": "dimension",
+      "default": {
+        "$value": "{cds.primitive.dimension.3}",
+        "$description": "Focus ring on everything except fields."
+      },
+      "field": {
+        "$value": "{cds.primitive.dimension.2}",
+        "$description": "Focus ring on fields, outside their own outline."
+      }
+    },
+    "shadow": {
+      "$type": "shadow",
+      "app-icon": {
+        "$value": {
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 4,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "color": "{cds.primitive.color.alpha.neutral-900-20}"
+        },
+        "$description": "Under app pictures."
+      },
+      "app-icon-nested": {
+        "$value": {
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "color": "{cds.primitive.color.alpha.neutral-950-28}"
+        },
+        "$description": "Under app pictures inside a folder."
+      },
+      "floating": {
+        "$value": {
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 8,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 24,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "color": "{cds.primitive.color.alpha.black-24}"
+        },
+        "$description": "Dock, menus and messages."
+      },
+      "dropdown": {
+        "$value": {
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 10,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 30,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "color": "{cds.primitive.color.alpha.black-24}"
+        },
+        "$description": "Search dropdown."
+      },
+      "dialog": {
+        "$value": {
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 18,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 50,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "color": "{cds.primitive.color.alpha.black-32}"
+        },
+        "$description": "Dialogs."
+      }
+    },
+    "motion": {
+      "duration": {
+        "$type": "duration",
+        "press": {
+          "$value": {
+            "value": 100,
+            "unit": "ms"
+          },
+          "$description": "Shrinking on press."
+        },
+        "release": {
+          "$value": {
+            "value": 160,
+            "unit": "ms"
+          },
+          "$description": "Returning to full size after a press."
+        },
+        "hover": {
+          "$value": {
+            "value": 120,
+            "unit": "ms"
+          },
+          "$description": "Ring and shadow changes on hover."
+        }
+      },
+      "easing": {
+        "$type": "cubicBezier",
+        "default": {
+          "$value": [0.23, 1, 0.32, 1],
+          "$description": "All movement. Remove movement when reduced motion is on."
+        },
+        "hover": {
+          "$value": [0, 0, 0.58, 1],
+          "$description": "Ring and shadow changes on hover (CSS ease-out)."
+        }
+      },
+      "scale": {
+        "$type": "number",
+        "control": {
+          "$value": 0.97,
+          "$description": "Size of a button while pressed."
+        },
+        "picture": {
+          "$value": 0.95,
+          "$description": "Size of an app or folder picture while pressed."
+        }
+      }
+    },
+    "breakpoint": {
+      "$type": "dimension",
+      "tablet": {
+        "$value": {
+          "value": 621,
+          "unit": "px"
+        },
+        "$description": "Container width where the phone layout ends."
+      },
+      "desktop": {
+        "$value": {
+          "value": 1001,
+          "unit": "px"
+        },
+        "$description": "Container width where the tool rail and full dock appear."
+      }
+    }
+  }
+}

@@ -8,3 +8,6 @@ src/components/ErrorBlock/animations/
 .superpowers
 apps/*/manifests
 apps/*/services
+packages/classroom-ds/src/styles
+packages/classroom-ds/tokens/catalog.json
+packages/classroom-ds/preview.html

@@ -1,0 +1,21 @@
+# Classroom design system
+
+> Tokens for a student launcher and classroom dashboard, on Tailwind CSS 4 and shadcn/ui. Light theme only so far. There are no components yet: do not import or invent any.
+
+Pick a token by what it is for, not by how it looks. Read the catalog first: it has every name, use, CSS variable, Tailwind class and value.
+
+## Read first
+
+- [Rules](AGENTS.md): what to do and never do, and how to change something
+- [Token catalog](tokens/catalog.json): every token a component may use
+- [Token guide](tokens/README.md): how names work, which token to choose, how to add one
+
+## Source files
+
+- [Semantic tokens](tokens/semantic.json): roles, in W3C format
+- [Primitive tokens](tokens/primitive.json): raw values, never used directly
+- [shadcn map](tokens/shadcn.map.json): which token each shadcn/ui variable uses
+
+## Optional
+
+- [Migration](tokens/migration.json): the prototype's old token names and their replacements

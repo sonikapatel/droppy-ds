@@ -1,0 +1,61 @@
+{
+  "$description": "Points every shadcn/ui variable and every Tailwind scale step at a semantic token. scripts/build.ts turns this into src/styles/theme.css.",
+  "variables": {
+    "background": "color.surface.page",
+    "foreground": "color.text.primary",
+    "card": "color.surface.raised",
+    "card-foreground": "color.text.primary",
+    "popover": "color.surface.raised",
+    "popover-foreground": "color.text.primary",
+    "primary": "color.action.primary.rest",
+    "primary-foreground": "color.action.on-primary.rest",
+    "secondary": "color.surface.raised",
+    "secondary-foreground": "color.action.ink.rest",
+    "muted": "color.surface.page",
+    "muted-foreground": "color.text.secondary",
+    "accent": "color.item.default.hover",
+    "accent-foreground": "color.text.primary",
+    "destructive": "color.text.error",
+    "border": "color.border.divider",
+    "input": "color.border.control",
+    "ring": "color.focus.ring",
+    "chart-1": "color.category.1.back",
+    "chart-2": "color.category.2.back",
+    "chart-3": "color.category.3.back",
+    "chart-4": "color.category.4.back",
+    "chart-5": "color.category.5.back",
+    "sidebar": "color.surface.raised",
+    "sidebar-foreground": "color.text.primary",
+    "sidebar-primary": "color.action.primary.rest",
+    "sidebar-primary-foreground": "color.action.on-primary.rest",
+    "sidebar-accent": "color.item.current.rest",
+    "sidebar-accent-foreground": "color.text.primary",
+    "sidebar-border": "color.border.divider",
+    "sidebar-ring": "color.focus.ring"
+  },
+  "text": {
+    "xs": "type.body.sm-tight",
+    "sm": "type.body.sm",
+    "base": "type.body.md",
+    "lg": "type.title.md",
+    "xl": "type.title.lg",
+    "2xl": "type.greeting.phone",
+    "3xl": "type.greeting.tall"
+  },
+  "radius": {
+    "sm": "radius.small",
+    "md": "radius.small",
+    "lg": "radius.container",
+    "xl": "radius.container",
+    "2xl": "radius.dock"
+  },
+  "shadow": {
+    "md": "shadow.floating",
+    "lg": "shadow.dialog"
+  },
+  "breakpoint": {
+    "sm": "breakpoint.tablet",
+    "md": "breakpoint.tablet",
+    "lg": "breakpoint.desktop"
+  }
+}

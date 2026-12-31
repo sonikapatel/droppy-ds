@@ -1,0 +1,595 @@
+{
+  "cds": {
+    "primitive": {
+      "color": {
+        "$type": "color",
+        "neutral": {
+          "0": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [1.0, 1.0, 1.0],
+              "alpha": 1,
+              "hex": "#ffffff"
+            },
+            "$description": "Neutral, step 0. Raw value: use a semantic color instead."
+          },
+          "50": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.945098, 0.960784, 0.980392],
+              "alpha": 1,
+              "hex": "#f1f5fa"
+            },
+            "$description": "Neutral, step 50. Raw value: use a semantic color instead."
+          },
+          "300": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.705882, 0.752941, 0.807843],
+              "alpha": 1,
+              "hex": "#b4c0ce"
+            },
+            "$description": "Neutral, step 300. Raw value: use a semantic color instead."
+          },
+          "600": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.301961, 0.356863, 0.419608],
+              "alpha": 1,
+              "hex": "#4d5b6b"
+            },
+            "$description": "Neutral, step 600. Raw value: use a semantic color instead."
+          },
+          "900": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.078431, 0.12549, 0.180392],
+              "alpha": 1,
+              "hex": "#14202e"
+            },
+            "$description": "Neutral, step 900. Raw value: use a semantic color instead."
+          }
+        },
+        "blue": {
+          "50": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.894118, 0.92549, 0.972549],
+              "alpha": 1,
+              "hex": "#e4ecf8"
+            },
+            "$description": "Blue, step 50. Raw value: use a semantic color instead."
+          },
+          "100": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.843137, 0.909804, 0.988235],
+              "alpha": 1,
+              "hex": "#d7e8fc"
+            },
+            "$description": "Blue, step 100. Raw value: use a semantic color instead."
+          },
+          "150": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.788235, 0.854902, 0.945098],
+              "alpha": 1,
+              "hex": "#c9daf1"
+            },
+            "$description": "Blue, step 150. Raw value: use a semantic color instead."
+          },
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.741176, 0.835294, 0.956863],
+              "alpha": 1,
+              "hex": "#bdd5f4"
+            },
+            "$description": "Blue, step 200. Raw value: use a semantic color instead."
+          },
+          "250": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.658824, 0.760784, 0.905882],
+              "alpha": 1,
+              "hex": "#a8c2e7"
+            },
+            "$description": "Blue, step 250. Raw value: use a semantic color instead."
+          },
+          "300": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.639216, 0.764706, 0.92549],
+              "alpha": 1,
+              "hex": "#a3c3ec"
+            },
+            "$description": "Blue, step 300. Raw value: use a semantic color instead."
+          },
+          "600": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.121569, 0.388235, 0.768627],
+              "alpha": 1,
+              "hex": "#1f63c4"
+            },
+            "$description": "Blue, step 600. Raw value: use a semantic color instead."
+          },
+          "700": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.101961, 0.32549, 0.647059],
+              "alpha": 1,
+              "hex": "#1a53a5"
+            },
+            "$description": "Blue, step 700. Raw value: use a semantic color instead."
+          },
+          "800": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.082353, 0.262745, 0.521569],
+              "alpha": 1,
+              "hex": "#154385"
+            },
+            "$description": "Blue, step 800. Raw value: use a semantic color instead."
+          }
+        },
+        "red": {
+          "700": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.690196, 0.062745, 0.164706],
+              "alpha": 1,
+              "hex": "#b0102a"
+            },
+            "$description": "Red, step 700. Raw value: use a semantic color instead."
+          }
+        },
+        "yellow": {
+          "400": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.960784, 0.701961, 0.003922],
+              "alpha": 1,
+              "hex": "#f5b301"
+            },
+            "$description": "Yellow, step 400. Raw value: use a semantic color instead."
+          }
+        },
+        "amber": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [1.0, 0.85098, 0.541176],
+              "alpha": 1,
+              "hex": "#ffd98a"
+            },
+            "$description": "Amber, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.941176, 0.662745, 0.180392],
+              "alpha": 1,
+              "hex": "#f0a92e"
+            },
+            "$description": "Amber, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "lime": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.74902, 0.901961, 0.627451],
+              "alpha": 1,
+              "hex": "#bfe6a0"
+            },
+            "$description": "Lime, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.360784, 0.65098, 0.227451],
+              "alpha": 1,
+              "hex": "#5ca63a"
+            },
+            "$description": "Lime, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "orange": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [1.0, 0.768627, 0.658824],
+              "alpha": 1,
+              "hex": "#ffc4a8"
+            },
+            "$description": "Orange, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.878431, 0.439216, 0.235294],
+              "alpha": 1,
+              "hex": "#e0703c"
+            },
+            "$description": "Orange, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "sky": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.647059, 0.8, 0.980392],
+              "alpha": 1,
+              "hex": "#a5ccfa"
+            },
+            "$description": "Sky, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.239216, 0.545098, 0.909804],
+              "alpha": 1,
+              "hex": "#3d8be8"
+            },
+            "$description": "Sky, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "violet": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.823529, 0.768627, 1.0],
+              "alpha": 1,
+              "hex": "#d2c4ff"
+            },
+            "$description": "Violet, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.545098, 0.419608, 0.909804],
+              "alpha": 1,
+              "hex": "#8b6be8"
+            },
+            "$description": "Violet, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "green": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.662745, 0.890196, 0.709804],
+              "alpha": 1,
+              "hex": "#a9e3b5"
+            },
+            "$description": "Green, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.247059, 0.639216, 0.352941],
+              "alpha": 1,
+              "hex": "#3fa35a"
+            },
+            "$description": "Green, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "pink": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [1.0, 0.729412, 0.827451],
+              "alpha": 1,
+              "hex": "#ffbad3"
+            },
+            "$description": "Pink, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.878431, 0.345098, 0.560784],
+              "alpha": 1,
+              "hex": "#e0588f"
+            },
+            "$description": "Pink, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "teal": {
+          "200": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.639216, 0.901961, 0.87451],
+              "alpha": 1,
+              "hex": "#a3e6df"
+            },
+            "$description": "Teal, step 200. Raw value: use a semantic color instead."
+          },
+          "500": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.137255, 0.639216, 0.607843],
+              "alpha": 1,
+              "hex": "#23a39b"
+            },
+            "$description": "Teal, step 500. Raw value: use a semantic color instead."
+          }
+        },
+        "alpha": {
+          "neutral-50-14": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.945098, 0.960784, 0.980392],
+              "alpha": 0.14,
+              "hex": "#f1f5fa"
+            },
+            "$description": "See-through neutral-50-14. Raw value: use a semantic token instead."
+          },
+          "neutral-50-28": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.945098, 0.960784, 0.980392],
+              "alpha": 0.28,
+              "hex": "#f1f5fa"
+            },
+            "$description": "See-through neutral-50-28. Raw value: use a semantic token instead."
+          },
+          "neutral-900-20": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.078431, 0.12549, 0.180392],
+              "alpha": 0.2,
+              "hex": "#14202e"
+            },
+            "$description": "See-through neutral-900-20. Raw value: use a semantic token instead."
+          },
+          "neutral-950-28": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.043137, 0.078431, 0.133333],
+              "alpha": 0.28,
+              "hex": "#0b1422"
+            },
+            "$description": "See-through neutral-950-28. Raw value: use a semantic token instead."
+          },
+          "neutral-950-40": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.043137, 0.078431, 0.133333],
+              "alpha": 0.4,
+              "hex": "#0b1422"
+            },
+            "$description": "See-through neutral-950-40. Raw value: use a semantic token instead."
+          },
+          "black-24": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.0, 0.0, 0.0],
+              "alpha": 0.24,
+              "hex": "#000000"
+            },
+            "$description": "See-through black-24. Raw value: use a semantic token instead."
+          },
+          "black-32": {
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [0.0, 0.0, 0.0],
+              "alpha": 0.32,
+              "hex": "#000000"
+            },
+            "$description": "See-through black-32. Raw value: use a semantic token instead."
+          }
+        }
+      },
+      "dimension": {
+        "$type": "dimension",
+        "1": {
+          "$value": {
+            "value": 1,
+            "unit": "px"
+          },
+          "$description": "Raw 1px step: use a semantic token instead."
+        },
+        "2": {
+          "$value": {
+            "value": 2,
+            "unit": "px"
+          },
+          "$description": "Raw 2px step: use a semantic token instead."
+        },
+        "3": {
+          "$value": {
+            "value": 3,
+            "unit": "px"
+          },
+          "$description": "Raw 3px step: use a semantic token instead."
+        },
+        "4": {
+          "$value": {
+            "value": 4,
+            "unit": "px"
+          },
+          "$description": "Raw 4px step: use a semantic token instead."
+        },
+        "8": {
+          "$value": {
+            "value": 8,
+            "unit": "px"
+          },
+          "$description": "Raw 8px step: use a semantic token instead."
+        },
+        "12": {
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          },
+          "$description": "Raw 12px step: use a semantic token instead."
+        },
+        "16": {
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$description": "Raw 16px step: use a semantic token instead."
+        },
+        "20": {
+          "$value": {
+            "value": 20,
+            "unit": "px"
+          },
+          "$description": "Raw 20px step: use a semantic token instead."
+        },
+        "24": {
+          "$value": {
+            "value": 24,
+            "unit": "px"
+          },
+          "$description": "Raw 24px step: use a semantic token instead."
+        },
+        "32": {
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$description": "Raw 32px step: use a semantic token instead."
+        },
+        "36": {
+          "$value": {
+            "value": 36,
+            "unit": "px"
+          },
+          "$description": "Raw 36px step: use a semantic token instead."
+        },
+        "40": {
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$description": "Raw 40px step: use a semantic token instead."
+        },
+        "44": {
+          "$value": {
+            "value": 44,
+            "unit": "px"
+          },
+          "$description": "Raw 44px step: use a semantic token instead."
+        },
+        "48": {
+          "$value": {
+            "value": 48,
+            "unit": "px"
+          },
+          "$description": "Raw 48px step: use a semantic token instead."
+        },
+        "56": {
+          "$value": {
+            "value": 56,
+            "unit": "px"
+          },
+          "$description": "Raw 56px step: use a semantic token instead."
+        },
+        "64": {
+          "$value": {
+            "value": 64,
+            "unit": "px"
+          },
+          "$description": "Raw 64px step: use a semantic token instead."
+        },
+        "72": {
+          "$value": {
+            "value": 72,
+            "unit": "px"
+          },
+          "$description": "Raw 72px step: use a semantic token instead."
+        },
+        "96": {
+          "$value": {
+            "value": 96,
+            "unit": "px"
+          },
+          "$description": "Raw 96px step: use a semantic token instead."
+        },
+        "999": {
+          "$value": {
+            "value": 999,
+            "unit": "px"
+          },
+          "$description": "Raw 999px step: use a semantic token instead."
+        }
+      },
+      "font": {
+        "family": {
+          "$type": "fontFamily",
+          "display": {
+            "$value": ["Red Hat Display", "sans-serif"],
+            "$description": "Raw heading typeface: use a semantic token instead."
+          },
+          "text": {
+            "$value": ["Red Hat Text", "system-ui", "sans-serif"],
+            "$description": "Raw reading typeface: use a semantic token instead."
+          }
+        },
+        "size": {
+          "$type": "dimension",
+          "14": {
+            "$value": {
+              "value": 0.875,
+              "unit": "rem"
+            },
+            "$description": "Raw 14px font size: use a semantic token instead."
+          },
+          "16": {
+            "$value": {
+              "value": 1.0,
+              "unit": "rem"
+            },
+            "$description": "Raw 16px font size: use a semantic token instead."
+          },
+          "20": {
+            "$value": {
+              "value": 1.25,
+              "unit": "rem"
+            },
+            "$description": "Raw 20px font size: use a semantic token instead."
+          },
+          "24": {
+            "$value": {
+              "value": 1.5,
+              "unit": "rem"
+            },
+            "$description": "Raw 24px font size: use a semantic token instead."
+          },
+          "32": {
+            "$value": {
+              "value": 2.0,
+              "unit": "rem"
+            },
+            "$description": "Raw 32px font size: use a semantic token instead."
+          },
+          "40": {
+            "$value": {
+              "value": 2.5,
+              "unit": "rem"
+            },
+            "$description": "Raw 40px font size: use a semantic token instead."
+          }
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "regular": {
+            "$value": 400,
+            "$description": "Raw weight for reading: use a semantic token instead."
+          },
+          "semibold": {
+            "$value": 600,
+            "$description": "Raw weight for anything pressed: use a semantic token instead."
+          },
+          "extrabold": {
+            "$value": 800,
+            "$description": "Raw weight for headings: use a semantic token instead."
+          }
+        }
+      }
+    }
+  }
+}

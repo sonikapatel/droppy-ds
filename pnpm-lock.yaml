@@ -204,6 +204,21 @@ importers:
         specifier: ^4.1.10
         version: 4.1.10(@types/node@26.2.0)(@vitest/browser-playwright@4.1.10)(@vitest/coverage-v8@4.1.10)(vite@8.2.1(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.12)(yaml@2.9.0))
 
+  packages/classroom-ds:
+    devDependencies:
+      '@terrazzo/cli':
+        specifier: ^2.7.1
+        version: 2.7.1(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.12)
+      '@terrazzo/parser':
+        specifier: ^2.7.1
+        version: 2.7.1(yaml-to-momoa@0.1.0)
+      '@terrazzo/plugin-css':
+        specifier: ^2.7.1
+        version: 2.7.1(patch_hash=6f7661621f1b1742509e20135b7f9c0ef6d349243f94d4c1365a6cf755a4804e)(@terrazzo/cli@2.7.1(@types/node@26.2.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.12))(@terrazzo/parser@2.7.1(yaml-to-momoa@0.1.0))
+      tailwindcss:
+        specifier: ^4.3.5
+        version: 4.3.5
+
 packages:
 
   '@adobe/css-tools@4.5.0':
@@ -3642,6 +3657,9 @@ packages:
   supports-preserve-symlinks-flag@1.0.0:
     resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
     engines: {node: '>= 0.4'}
+
+  tailwindcss@4.3.5:
+    resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
   term-size@2.2.1:
     resolution: {integrity: sha512-wK0Ri4fOGjv/XPy8SBHZChl8CM7uMc5VML7SqiQ0zG7+J5Vr+RMQDoHa2CNT6KHUnTGIXH34UDMkPzAUyapBZg==}
@@ -7759,6 +7777,8 @@ snapshots:
       has-flag: 4.0.0
 
   supports-preserve-symlinks-flag@1.0.0: {}
+
+  tailwindcss@4.3.5: {}
 
   term-size@2.2.1: {}
 

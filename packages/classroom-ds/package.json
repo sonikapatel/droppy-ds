@@ -1,0 +1,23 @@
+{
+  "name": "classroom-ds",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Classroom design system: tokens now, shadcn/ui-based components next.",
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./src/styles/tokens.css",
+    "./theme.css": "./src/styles/theme.css",
+    "./catalog.json": "./tokens/catalog.json"
+  },
+  "scripts": {
+    "build:tokens": "terrazzo build && node scripts/build.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test scripts/*.test.ts"
+  },
+  "devDependencies": {
+    "@terrazzo/cli": "^2.7.1",
+    "@terrazzo/parser": "^2.7.1",
+    "@terrazzo/plugin-css": "^2.7.1",
+    "tailwindcss": "^4.3.5"
+  }
+}
